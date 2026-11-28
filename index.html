@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MADU HL DAN HERBAMOJO</title>
+
+  <link rel="stylesheet" href="style.css">
+  <script src="https://unpkg.com/lottie-web@5.12.2/build/player/lottie.min.js" defer></script>
+</head>
+<body>
+
+<header class="hero">
+  <h1>KUAT SEPERTI <span>BATU</span> & TAHAN SAMPAI <span>SUBUH</span></h1>
+
+  <div class="promo-text">
+    ALAMI, BPOM, HALAL
+    <span class="highlight">Jangan Sampai Kehabisan</span>
+    MAU?!
+  </div>
+
+  <div class="hero-image">
+    <img src="image.webp" alt="CuanPRO Bonus"
+         width="350" height="350"
+         loading="lazy" decoding="async">
+  </div>
+
+  <button id="ctaBtn" class="cta-btn">
+    <b>BELI SEKARANG, DISKON 50%</b>
+  </button>
+</header>
+
+<section class="live-section">
+  <div class="live-box">
+    <div class="live-header">
+      <span>Pembelian Real-time</span>
+      <span class="live-badge">● LIVE</span>
+    </div>
+
+    <div class="live-list">
+      <div id="liveTrack"></div>
+    </div>
+  </div>
+</section>
+
+<div id="rewardModal" class="modal-overlay">
+  <div class="modal-box dana-style">
+    <div class="success-check">
+      <div id="successLottie"></div>
+    </div>
+
+    <h2>Diskon Anda Berhasil Di tambahkan</h2>
+
+    <p class="modal-desc">
+      Program Diskon khusus hari ini telah di proses
+      dan telah tersedia di akun anda.
+    </p>
+
+    <button class="modal-btn dana-btn" onclick="goCek()">
+      Cek Diskon Sekarang
+    </button>
+
+    <small class="modal-note">
+      Diskon • Promo • Hanya Hari ini
+    </small>
+  </div>
+</div>
+
+<div class="money-rain" aria-hidden="true">
+  <span>💰</span><span>💵</span><span>💰</span>
+  <span>💵</span><span>💰</span><span>💵</span>
+</div>
+
+<script src="script.js" defer></script>
+</body>
+</html>
+
